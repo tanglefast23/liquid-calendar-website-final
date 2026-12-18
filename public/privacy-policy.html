@@ -87,10 +87,10 @@
 <body>
   <div class="container">
     <h1>Privacy Policy</h1>
-    <p class="subtitle">Liquid Calendar — Last updated: March 12, 2026</p>
+    <p class="subtitle">Liquid Calendar — Last updated: December 19, 2026</p>
 
     <p>
-      Liquid Calendar is an iPhone calendar app. This policy explains what data the app can access, where that data is stored, and which third parties are involved.
+      Liquid Calendar is an iPhone calendar app developed by Tanglefast. This policy explains what data the app can access, where that data is stored, and which third parties are involved.
     </p>
 
     <h2>1. What the app accesses</h2>
@@ -101,14 +101,17 @@
         If you grant calendar permission, Liquid Calendar reads and writes events in the calendars available on your device. That includes Apple calendars and any Google calendars you connect through Google OAuth.
       </p>
       <p>
-        Liquid Calendar does not operate its own cloud event database. Your events remain in the calendar accounts you already use.
+        Liquid Calendar does not operate its own cloud event database. Your events stay in the calendar accounts you already use.
+      </p>
+      <p>
+        To load Google Calendar quickly, the app keeps an encrypted copy of your recent Google events on your iPhone only. This copy covers about 30 days before and 6 months after the dates you view. It holds event titles, dates and times, locations, and which calendar each event belongs to. It does not hold event notes. The app refreshes this copy while you use it and deletes any part that has not refreshed for 7 days. Disconnecting Google Calendar deletes the whole copy.
       </p>
     </div>
 
     <div class="card">
       <h3>Voice input</h3>
       <p>
-        If you use voice entry, the app uses iOS speech-recognition APIs to convert your speech into text for event creation. The app does not run its own speech-processing backend.
+        If you use voice entry, the app uses Apple's speech recognition in on-device mode to turn your speech into text for event creation. Your speech is processed on your iPhone and is not sent to Liquid Calendar. The app does not run its own speech-processing backend.
       </p>
     </div>
 
@@ -128,8 +131,9 @@
 
     <h2>2. Data stored by Liquid Calendar</h2>
     <ul>
-      <li>App preferences such as selected calendars, view preferences, and Pro access state are stored locally on your device.</li>
+      <li>App preferences such as selected calendars and view preferences are stored locally on your device.</li>
       <li>Google Calendar OAuth tokens are stored in iOS secure storage.</li>
+      <li>An encrypted copy of recent Google Calendar events is stored on your device, as described in section 1. It never leaves your device and is deleted when you disconnect Google Calendar.</li>
       <li>The app does not provide an in-app account system and does not maintain a user profile database.</li>
     </ul>
 
@@ -138,9 +142,8 @@
     <ul>
       <li><strong>Google Calendar</strong> for connected Google calendar access. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></li>
       <li><strong>Apple Maps</strong> for optional place autocomplete when you search event locations. <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/" target="_blank" rel="noopener">Privacy Policy</a></li>
-      <li><strong>RevenueCat</strong> for one-time Pro purchase entitlement and restore handling. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></li>
-      <li><strong>PostHog</strong> for product analytics when configured. <a href="https://posthog.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></li>
-      <li><strong>Sentry</strong> for crash reporting and diagnostics when configured. <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Privacy Policy</a></li>
+      <li><strong>PostHog</strong> for product analytics, only in builds where analytics is explicitly turned on. It receives non-calendar app usage events and an anonymous device ID. It does not receive your event titles, notes, or locations. <a href="https://posthog.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></li>
+      <li><strong>Sentry</strong> for crash reports and performance data, only in builds where crash reporting is explicitly turned on. Reports include device and app details and the error that occurred. The app removes email addresses and calendar IDs from reports before sending. <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Privacy Policy</a></li>
     </ul>
 
     <h2>4. How Google user data is shared, transferred, or disclosed</h2>
@@ -148,8 +151,8 @@
       <li>Liquid Calendar does not sell Google user data.</li>
       <li>Liquid Calendar does not transfer or disclose Google user data to data brokers, information resellers, ad networks, or other unrelated third parties.</li>
       <li>Google Calendar data is shared with Google only as needed to provide the user-facing features you request, such as connecting your Google account, loading your calendars, and creating, updating, or deleting events on your behalf.</li>
-      <li>Liquid Calendar does not operate its own calendar backend and does not copy Google Calendar event data into a Liquid Calendar cloud database.</li>
-      <li>Google user data may be disclosed only if required to comply with applicable law, enforce the app's terms, or respond to security or abuse issues.</li>
+      <li>Liquid Calendar does not operate its own calendar backend and does not copy Google Calendar event data into a Tanglefast cloud database. The only copy the app keeps is the encrypted on-device copy described in section 1.</li>
+      <li>Google user data may be disclosed only if required to comply with applicable law, enforce the app’s terms, or respond to security or abuse issues.</li>
       <li>The use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</li>
     </ul>
 
@@ -157,37 +160,40 @@
     <ul>
       <li>No Liquid Calendar account signup or sign-in.</li>
       <li>No Liquid Calendar-managed cloud sync.</li>
-      <li>No HealthKit integration in the shipped app.</li>
+      <li>No HealthKit data access.</li>
       <li>No training or fine-tuning of AI models on your calendar data.</li>
     </ul>
 
     <h2>6. Security</h2>
     <ul>
       <li>The app relies on iOS secure storage for sensitive local tokens.</li>
+      <li>The on-device copy of Google events is encrypted with a key kept in iOS secure storage.</li>
       <li>Network communication to third-party services uses HTTPS.</li>
-      <li>Calendar data is stored by the calendar providers you use, not by Liquid Calendar's own backend.</li>
+      <li>Calendar data is stored by the calendar providers you use, not by Liquid Calendar’s own backend.</li>
     </ul>
 
     <h2>7. Retention and deletion</h2>
     <ul>
       <li>You can edit or delete events through the calendar account that owns them.</li>
-      <li>You can disconnect Google Calendar from inside the app, which clears the app's local Google tokens.</li>
+      <li>You can disconnect Google Calendar from inside the app. This deletes the app’s local Google tokens and its on-device copy of your Google events.</li>
+      <li>Parts of the on-device Google event copy that have not refreshed for 7 days are deleted automatically.</li>
       <li>You can remove the app and its locally stored preferences from your device at any time.</li>
+      <li>In builds where optional PostHog analytics or Sentry crash reporting is enabled, records are not linked to a user account; you can email <a href="mailto:mrjoevu@hotmail.com">mrjoevu@hotmail.com</a> with any privacy or deletion request.</li>
     </ul>
 
     <h2>8. Changes to this policy</h2>
     <p>
-      This policy may change as the shipped product changes. The "Last updated" date above reflects the latest revision.
+      We may update this policy as Liquid Calendar evolves. Check the “Last updated” date above for the latest version.
     </p>
 
     <h2>9. Contact</h2>
     <p>
-      Questions about privacy or data handling can be sent to
+      Send privacy or data questions to
       <a href="mailto:mrjoevu@hotmail.com">mrjoevu@hotmail.com</a>.
     </p>
 
     <footer>
-      &copy; 2026 Liquid Calendar. All rights reserved.
+      &copy; 2026 Tanglefast. All rights reserved.
     </footer>
   </div>
 </body>
