@@ -7,18 +7,18 @@ import { Timer, Waveform, Fingerprint } from "@phosphor-icons/react";
 const PILLARS = [
   {
     icon: <Timer weight="duotone" className="w-5 h-5 text-teal-400" />,
-    title: "Physics, not pixels",
-    text: "Time blocks stretch and compress based on density. Your busiest hours physically rise to the surface.",
+    title: "Elastic Month & 5 Views",
+    text: "Busy days expand cleanly in Month view, alongside Compact Day, 3-Day, Week, and Agenda views.",
   },
   {
     icon: <Waveform weight="duotone" className="w-5 h-5 text-teal-400" />,
-    title: "Gesture-native",
-    text: "Every interaction is designed for your thumb. Press, drag, and scrub with sub-minute precision.",
+    title: "Gesture & Voice Fast",
+    text: "Hold-to-Zoom fluid cards, Quick Multi Add, and Smart Add natural language & voice entry.",
   },
   {
     icon: <Fingerprint weight="duotone" className="w-5 h-5 text-teal-400" />,
-    title: "Offline-first",
-    text: "SQLite on device, PowerSync to the cloud. Your data lives on your phone, syncs when it can.",
+    title: "Private & Direct Sync",
+    text: "Local Apple Calendar integration plus optional direct Google Calendar sync. No account needed.",
   },
 ];
 

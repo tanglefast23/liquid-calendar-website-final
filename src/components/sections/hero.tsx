@@ -43,25 +43,29 @@ export function HeroSection() {
             </h1>
 
             <TextGenerateEffect
-              words="A physics-based calendar where time breathes, hours stretch, and your schedule flows like water under your fingertips."
+              words="An elastic calendar for iPhone and iPad where busy days expand cleanly, Hold-to-Zoom pulls your schedule into focus, and every view stays fast and readable."
               className="max-w-[45ch] text-lg md:text-xl font-medium leading-relaxed"
               duration={0.4}
             />
+
+            <p className="mt-4 text-sm text-zinc-400">
+              $4.99 one-time purchase on the App Store · No account · No subscriptions · No in-app purchases
+            </p>
 
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 1.2, type: "spring", stiffness: 100, damping: 20 }}
-              className="flex items-center gap-4 mt-10"
+              className="flex flex-wrap items-center gap-4 mt-8"
             >
               <a
-                href="#download"
+                href="#pricing"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-black border border-zinc-800 text-sm font-semibold text-white hover:bg-zinc-900 transition-all"
               >
                 <AppleLogo weight="fill" className="w-5 h-5 mb-0.5" />
                 <div className="flex flex-col items-start leading-none pr-2">
-                  <span className="text-[10px] text-zinc-400">Download on the</span>
-                  <span className="text-sm">App Store</span>
+                  <span className="text-[10px] text-zinc-400">Coming soon to the</span>
+                  <span className="text-sm">App Store · $4.99</span>
                 </div>
                 <div className="w-[1px] h-6 bg-zinc-700/50" />
                 <Drop weight="fill" className="w-5 h-5 text-teal-400" />

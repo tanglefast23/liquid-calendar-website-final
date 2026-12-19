@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Liquid Calendar — Time You Can Feel",
+  title: "Liquid Calendar — Fluid Calendar for iPhone and iPad",
   description:
-    "A fluid, physics-based calendar for iOS. Days breathe, hours stretch, and your schedule flows like water.",
+    "A fluid, elastic calendar for iPhone and iPad. $4.99 one-time purchase on the App Store — no account, no subscriptions, no in-app purchases.",
 };
 
 export default function RootLayout({

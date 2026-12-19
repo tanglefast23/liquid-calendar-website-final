@@ -60,11 +60,10 @@ export function Navigation() {
       href: "#views",
     },
     {
-      title: "Stack",
+      title: "Features",
       icon: <Stack weight="bold" className="w-full h-full text-zinc-300" />,
-      href: "#tech",
+      href: "#features",
     },
-
     {
       title: "Toggle Light/Dark",
       icon: <ThemeToggleIcon />,
